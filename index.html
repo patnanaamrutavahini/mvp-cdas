@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Total Cases: {{ cases|length }}</h3>
+
+<table>
+    <tr>
+        <th>Case ID</th>
+        <th>Type</th>
+        <th>Officer</th>
+        <th>Phone</th>
+        <th>Deadline</th>
+        <th>Priority</th>
+    </tr>
+
+    {% for case in cases %}
+    <tr>
+        <td>{{ case.case_id }}</td>
+        <td>{{ case.case_type }}</td>
+        <td>{{ case.officer_name }}</td>
+        <td>{{ case.phone }}</td>
+        <td>{{ case.deadline }}</td>
+        <td>{{ case.priority }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

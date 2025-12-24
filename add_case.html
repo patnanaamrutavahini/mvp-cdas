@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Add New Case</h3>
+
+<form method="POST">
+    <input name="case_id" placeholder="Case ID" required>
+    <input name="case_type" placeholder="Case Type" required>
+    <input name="officer_name" placeholder="Officer Name" required>
+    <input name="phone" placeholder="+91XXXXXXXXXX" required>
+    <input type="date" name="deadline" required>
+
+    <select name="priority">
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+    </select>
+
+    <button type="submit">Add Case</button>
+</form>
+
+{% endblock %}
